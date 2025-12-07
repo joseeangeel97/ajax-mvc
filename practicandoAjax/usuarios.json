@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "nombre": "Janina",
+    "primerApellido": "Dutzsenjko",
+    "correoElectronico": "janinaDZJK@gmail.com",
+    "fotografia": "/fotos/chica1.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Olitwia",
+    "primerApellido": "Fudali",
+    "correoElectronico": "oLITwia17P@hotmail.com",
+    "fotografia": "fotos/chica2.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Janne",
+    "primerApellido": "Abernathy",
+    "correoElectronico": "irishClub777@gmail.com",
+    "fotografia": "fotos/chica3.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Eivor",
+    "primerApellido": "Varinsdottir",
+    "correoElectronico": "asir2thend@yggdrasil.root",
+    "fotografia": "fotos/chico1.jpg"
+  }
+]

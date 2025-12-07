@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>About JSON</title>
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Discovering JSON</h1>
+      <button id="reset" class="reset-btn">🔄 Reset</button>
+    </header>
+    <section class="modal">
+      <h2>Are you curious?</h2>
+      <p><bdo dir="rtl">If you are a really eager person that <br>can't wait to know something</bdo></p>
+    <button> <bdo dir="rtl">Click here and discover <br> what have JSON prepare for you</bdo></button>
+    </section>
+    <article class="layer">
+      
+      <section class="piece">
+       <ul>
+        <li id="id" class="odd"></li>
+        <li id="nombre" class="even"></li>
+        <li id="apellido"class="odd"></li>
+        <li id="correo" class="even"></li>
+        <li id="imagen"class="odd"> <img src="" alt=""></li>
+       </ul>
+      </section>
+      
+      <button id="back">Rewind</button><button id="ahead">Forward</button>
+    </article>
+    <section class="piece-fragment"></section>
+    <section class="piece-fragmentId"></section>
+    <section class="piece-fragmentSurname"></section>
+    <section class="piece-filter"></section>
+
+    <article id="sort" class="box">
+      <p>Sort by:</p>
+      <button id="sn">Name</button><button id="si">Id</button><button id="ss">Surname</button>
+     </article>
+    
+    <article id="input" class="box">
+      <label for="filter">Insert an ID to discover who is hide behind it: </label>
+      <input type="number" name="filter" id="filter" min="1">
+    </article>
+
+
+
+
+    <script type="module" src="/js/controlador.js"></script>
+    
+  </body>
+  <footer>
+      <small>Is JSON your friend?</small>
+    
+</html>
